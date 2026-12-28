@@ -13,3 +13,4 @@ author_profile: true
 
 * [Collection of Haikus in Mandarin](/misc/haikus/)
 * [Short Poem](/misc/short_poem)
+* [Sense of Place](/misc/sense_of_place)
