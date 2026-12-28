@@ -30,7 +30,7 @@ Empty, charged, like all of us waiting under the flat white sky, sensing the imp
 
 And I am on my way to extend the legality of my stay in this strange country.<br>
 
-Coda - <br>
+_Coda - _<br>
 
 I keep thinking back to that English class in Year Eight, where we discussed “a sense of place”. Then we visited Lady Margaret Hall for the sense of that place. There’s a distinct, reductive sense to many places. The sense of the US suburb, the sense of the Hong Kong slums. When I sense that sense of a place, I sense a curious sense of being, where, despite the complete reliance of such sensing on my being, it feels like I am no longer my being, but part of the place. And then maybe the sense of place becomes a sense of self.
 
